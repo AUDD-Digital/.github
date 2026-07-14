@@ -1,0 +1,19 @@
+name: .github
+id: ari:cloud:compass:033435a5-1581-4af5-88e2-30c6172c6ab6:component/7b4e73c7-5fa7-4e44-85a5-26705e0ff5e0/54def6ae-7e1c-466e-90a6-bdcbb30beb18
+description: Config files for my GitHub profile.
+configVersion: 1
+typeId: CLOUD_RESOURCE
+ownerId: null
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/AUDD-Digital/.github
+relationships:
+  DEPENDS_ON: []
+labels:
+  - config
+  - github-config
+  - source:github
+customFields: null
