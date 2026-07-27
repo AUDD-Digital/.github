@@ -1,19 +1,24 @@
 name: .github
-id: ari:cloud:compass:033435a5-1581-4af5-88e2-30c6172c6ab6:component/7b4e73c7-5fa7-4e44-85a5-26705e0ff5e0/54def6ae-7e1c-466e-90a6-bdcbb30beb18
-description: Config files for my GitHub profile.
+id: 'ari:cloud:compass:033435a5-1581-4af5-88e2-30c6172c6ab6:component/7b4e73c7-5fa7-4e44-85a5-26705e0ff5e0/54def6ae-7e1c-466e-90a6-bdcbb30beb18'
+slug: github
+description: Config files for our GitHub profile.
 configVersion: 1
 typeId: CLOUD_RESOURCE
-ownerId: null
+ownerId: 'ari:cloud:identity::team/9b6f3e83-1a7e-4721-9b37-2bd7afb0ff41'
 fields:
-  tier: 4
+  lifecycle: Active
+  tier: 2
+  isMonorepoProject: false
 links:
   - name: null
     type: REPOSITORY
-    url: https://github.com/AUDD-Digital/.github
-relationships:
-  DEPENDS_ON: []
+    url: 'https://github.com/AUDD-Digital/.github'
+relationships: {}
 labels:
   - config
   - github-config
-  - source:github
+  - 'source:github'
 customFields: null
+
+# Learn more about formatting compass.yml:
+# https://go.atlassian.com/compass-yml-format
